@@ -1,7 +1,6 @@
-{
-  "name": "RetroOS 98",
-  "version": "0.0.8",
-  "minAppVersion": "1.13.0",
-  "author": "ThePharaohArt",
-  "authorUrl": "https://github.com/ThePharaohArt/"
+{  
+   "name": "Cyber Glow NEXT",  
+   "version": "2.8.7",  
+   "minAppVersion": "1.11.0",  
+   "author": "ThePharaohArt"
 }
