@@ -1,9 +1,13 @@
 # RetroOS 98 for Obsidian
-Changelog v0.0.8
-- Added: Style Setting options for color schemes based on actual Windows95/98 color schemes and Windows Plus #4 
-- Updated: Coloring for the codeblocks to be more visible #2 
-- Added: Style Setting option to change the width of the scrollbar #1 
-- Updated: Callouts to be more in line with the RetroOS 98 theme
+Changelog v0.1.1
+- Fixed: Removed the ugly tab shadow curves that obsidian keeps pushing 
+- Fixed: Sidebar not being colored correctly when collapsed
+- Fixed: Titlebar color accent
+- Fixed: Style Settings entry for Scrollbar Width
+- Fixed: Obsidian rounded the tab corners, this is fixed
+- Fixed: Right Sidebar toggle is flipped in Vanilla, No longer flipped for proper button look.
+- Fixed: Sidepanel tabs design
+- Fixed: Tabs active, hover and normal
 
 Experience the Windows 95/98 Feel in Obisidian, a faithful recreation of the Win98 OS style. Total support of light/dark mode, support tablet and phone views. Let me know if you find any bugs or have any suggestions on further improvements. 
 
